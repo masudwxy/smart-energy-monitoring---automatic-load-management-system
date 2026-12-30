@@ -69,8 +69,6 @@ During overload conditions, the lower-priority load will be disconnected first.
 
 - `Arduino_Code/` – Arduino source code
 - `Circuit_Diagrams/` – Circuit and block diagrams
-- `Hardware/` – Component details and wiring documentation
-- `Documentation/` – Project proposal and reports
 - `Images/` – Prototype and testing photographs
 
 ## Safety Note
